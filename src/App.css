@@ -1,0 +1,287 @@
+.bank {
+    color: rebeccapurple;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 300px;
+    margin: auto;
+}
+
+.log {
+    border: none;
+    color: blue;
+}
+
+.log:hover {
+    border: none;
+    background: rgb(240, 239, 239);
+    color: blue;
+
+}
+
+.bun {
+    box-shadow: solid black 10px;
+    height: 64px;
+    width: 300px;
+}
+
+.bun:hover {
+    background-color: blue;
+    color: white;
+}
+
+/* Input hover & focus disable */
+.input:hover,
+.input:focus {
+    box-shadow: none !important;
+    /* Bootstrap default shadow remove */
+    border-color: #ccc !important;
+    /* Keep border same */
+    outline: none !important;
+    /* Remove outline */
+}
+
+/* Icon hover disable */
+.icon:hover {
+    color: inherit !important;
+    /* Same color, no change */
+    cursor: default;
+    /* Optional: remove pointer */
+}
+
+.input {
+    background-color: blue;
+}
+
+input::placeholder {
+    color: white !important;
+}
+
+.icon {
+    color: white !important;
+}
+
+.ice {
+    box-shadow: solid black 5px;
+}
+
+/* Card container */
+.app-box {
+    background-color: #fff;
+    /* White background */
+    border-radius: 12px;
+    /* Rounded corners */
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* Black shadow */
+    cursor: pointer;
+    /* Pointer on hover */
+    transition: all 0.3s ease;
+    /* Smooth hover/active effect */
+    display: flex;
+    align-items: center;
+}
+
+/* Hover effect */
+.app-box:hover {
+    background-color: #007bff;
+    /* Change bg color on hover */
+    color: #fff !important;
+    /* Text color change */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Icon color change on hover */
+.app-box:hover .io {
+    color: #fff;
+    /* Icon color white on hover */
+}
+
+/* Active / click effect */
+.app-box:active {
+    transform: scale(0.98);
+    /* Slight shrink on click */
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Text adjustments */
+.app-box h6 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.app-box p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Icon */
+.io {
+    color: #007bff;
+    transition: color 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.nav-link {
+    position: relative;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #333 !important;
+    padding: 6px 20px;
+    transition: color 0.3s ease;
+}
+
+/* underline animation */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color:  rgb(73, 85, 255);
+    transition: all 0.4s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover {
+    color: rgb(89, 100, 255) !important;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+ .info{
+    height: 130px;
+    row-gap: 15px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.feature-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 40px 20px;
+  background: #fff;
+  overflow: hidden;
+  transition: transform 0.4s ease;
+  z-index: 1;
+  box-shadow: 3px solid black;
+}
+
+/* Blue Curve - Hidden initially */
+.feature-box::after {
+  content: "";
+  position: absolute;
+  bottom: -100px;
+  left: -80px;
+  width: 180px;
+  height: 180px;
+  background-color: #0d6efd;
+  border-radius: 50%;
+  transform: scale(0) translateY(40px);
+  transition: all 0.4s ease;
+  z-index: 0;
+  box-shadow: 3px solid black;
+}
+
+/* Hover effect */
+.feature-box:hover {
+  transform: translateY(-10px);
+}
+
+/* Curve appears from bottom */
+.feature-box:hover::after {
+  transform: scale(1) translateY(0);
+  z-index: -1;
+}
+
+/* Image */
+.image {
+  height: 50px;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+  z-index: 2;
+}
+
+.feature-box:hover .image {
+  transform: translateY(-5px);
+}
+
+
+.feature-box strong,
+.feature-box p {
+  z-index: 2;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+.ferrari-style {
+    font-family: 'MedievalSharp', cursive; /* custom font */
+    font-size: 2rem; /* bada size */
+    color: #170981; /* Ferrari red */
+    text-shadow: 2px 2px 4px #000000; /* shadow effect */
+  }
+
+  .google{
+    color: white;
+  }
+
+  h1{
+    color: #014A82;
+  }
+  p{
+    color: #014A82;
+  }
+  .pk{
+    color:  #014A82 ;
+    font-size: larger;
+    font-weight: 600;
+  }
+  .form-control {
+  border: 2px solid #014A82;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+h3{
+    color:  #014A82 ;
+}
+
+.search::placeholder{
+   color: grey !important;
+}
+
+
+.table-wrapper {
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.custom-table td,
+.custom-table tr,
+.custom-table table {
+  border: none !important;
+}
+
+.custom-table tbody tr {
+  border-bottom: 1px solid #dee2e6;
+}
+
+
+.custom-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+
+.custom-table tbody tr:first-child {
+  border-bottom: none;
+}
+
+.custom-table td {
+  color: #0d6efd !important  ;
+}
+

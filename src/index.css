@@ -1,0 +1,669 @@
+.bank {
+  color: rebeccapurple;
+  background-color: bisque;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 300px;
+  margin: auto;
+}
+
+.log {
+  border: none;
+  color: blue;
+}
+
+.log:hover {
+  border: none;
+  background: rgb(240, 239, 239);
+  color: blue;
+
+}
+
+.bun {
+  box-shadow: solid black 10px;
+  height: 64px;
+  width: 300px;
+}
+
+.bun:hover {
+  background-color: blue;
+  color: white;
+}
+
+/* Input hover & focus disable */
+.input:hover,
+.input:focus {
+  box-shadow: none !important;
+  /* Bootstrap default shadow remove */
+  border-color: #ccc !important;
+  /* Keep border same */
+  outline: none !important;
+
+}
+
+/* Icon hover disable */
+.icon:hover {
+  color: inherit !important;
+
+  cursor: default;
+
+}
+
+.input {
+  background-color: blue;
+}
+
+input::placeholder {
+  color: white !important;
+}
+
+.icon {
+  color: white !important;
+}
+
+.ice {
+  box-shadow: solid black 5px;
+}
+
+/* Card container */
+.app-box {
+  background-color: #fff;
+  /* White background */
+  border-radius: 12px;
+  /* Rounded corners */
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  /* Black shadow */
+  cursor: pointer;
+  /* Pointer on hover */
+  transition: all 0.3s ease;
+  /* Smooth hover/active effect */
+  display: flex;
+  align-items: center;
+}
+
+/* Hover effect */
+.app-box:hover {
+  background-color: #007bff;
+  color: #fff !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+.app-box:hover .io {
+  color: #fff;
+}
+
+ .iu:hover {
+  color: #fff;
+}
+
+
+.app-box:active {
+  transform: scale(0.98);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Text adjustments */
+.app-box h6 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.app-box p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Icon */
+.io {
+  color: #007bff;
+  transition: color 0.3s ease;
+  margin-bottom: 30px;
+}
+
+/* Base style for the link */
+/* 1. Reset base styles and handle Bootstrap conflicts */
+.animated-link {
+  position: relative;
+  color: #555 !important; /* Ensure gray text by default */
+  text-decoration: none !important;
+}
+
+/* 2. Create the line (starts at 0 width) */
+.animated-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -2px; /* Moves the line slightly below the text */
+  width: 0;
+  height: 2px;
+  background-color: #0d6efd;
+  transition: all 0.3s ease-in-out;
+  transform: translateX(-50%);
+}
+
+/* 3. ACTIVE STATE: This is what you need for 'fixed' look */
+.animated-link.active {
+  color: #0d6efd !important; /* Fixed Blue Color */
+  font-weight: 700 !important; /* Fixed Bold */
+}
+
+.animated-link.active::after {
+  width: 100% !important; /* Fixed underline */
+}
+
+/* 4. HOVER: Only for links that aren't already active */
+.animated-link:hover:not(.active) {
+  color: #0d6efd !important;
+}
+
+.animated-link:hover:not(.active)::after {
+  width: 80%;
+}
+
+
+.info {
+  height: 130px;
+  row-gap: 15px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.feature-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 40px 20px;
+  background: #fff;
+  overflow: hidden;
+  transition: transform 0.4s ease;
+  z-index: 1;
+  box-shadow: 3px solid black;
+}
+
+/* Blue Curve - Hidden initially */
+.feature-box::after {
+  content: "";
+  position: absolute;
+  bottom: -100px;
+  left: -80px;
+  width: 180px;
+  height: 180px;
+  background-color: #0d6efd;
+  border-radius: 50%;
+  transform: scale(0) translateY(40px);
+  transition: all 0.4s ease;
+  z-index: 0;
+  box-shadow: 3px solid black;
+}
+
+/* Hover effect */
+.feature-box:hover {
+  transform: translateY(-10px);
+}
+
+/* Curve appears from bottom */
+.feature-box:hover::after {
+  transform: scale(1) translateY(0);
+  z-index: -1;
+}
+
+/* Image */
+.image {
+  height: 50px;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+  z-index: 2;
+}
+
+.feature-box:hover .image {
+  transform: translateY(-5px);
+}
+
+
+.feature-box strong,
+.feature-box p {
+  z-index: 2;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.ooo {
+  font-family: 'MedievalSharp';
+  color: #170981;
+}
+
+.google {
+  color: white;
+}
+
+h1 {
+  color: #014A82;
+}
+
+p {
+  color: #014A82;
+}
+
+.pk {
+  color: #014A82;
+  font-size: larger;
+  font-weight: 600;
+}
+
+.form-control {
+  border: 2px solid #014A82;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+h3 {
+  color: #014A82;
+}
+
+.search::placeholder {
+  color: grey !important;
+}
+
+
+.table-wrapper {
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.custom-table td,
+.custom-table tr,
+.custom-table table {
+  border: none !important;
+}
+
+.custom-table tbody tr {
+  border-bottom: 1px solid #dee2e6;
+}
+
+
+.custom-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+
+.custom-table tbody tr:first-child {
+  border-bottom: none;
+}
+
+.custom-table td {
+  color: #0d6efd !important;
+}
+
+.background-image {
+
+  height: 700px;
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hi {
+  width: 100%;
+  margin: auto;
+  height: 70px;
+  background-color: white !important;
+  color: #170981 !important;
+  border-radius: 10px 10px 0 0;
+  border: 2px solid #170981;
+  margin-top: 10px;
+
+}
+
+.sha {
+  box-shadow: 0 11px 16px#0049814D;
+}
+
+.dataInput {
+  color: #000000 !important;
+  font-size: larger;
+  border-radius: 20%;
+}
+
+.responsive-map {
+  overflow: hidden;
+  height: 0;
+  padding-bottom: 30%;
+  position: relative;
+}
+
+.responsive-map iframe {
+  border: 0;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+  position: absolute;
+}
+
+.umaisILU {
+  height: 280px;
+  width: 310px;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 20px;
+  ;
+}
+
+.iu {
+  color: #014A82;
+}
+
+
+.tour-card {
+  height: 470px;
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.image-wrapper {
+  position: relative;
+}
+
+.image-wrapper img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 15px;
+  left: 0px;
+  background: #005ea6;
+  color: white;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  width: 210px;
+  clip-path: polygon(0 0, 90% 0, 75% 50%, 90% 100%, 0 100%);
+}
+
+.rating {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.rating span {
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.tour-route {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: black;
+}
+
+.btn-group-custom {
+  display: flex;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 500;
+  gap: 3px;
+  color: #004982;
+}
+
+.stat-item {
+  padding-bottom: 12px;
+  /* text aur border ke beech gap */
+  margin-bottom: 20px;
+  /* border aur next row ke beech gap */
+  border-bottom: 1px solid #00347c;
+  padding-bottom: 50px;
+
+}
+
+.stats-row {
+  margin: auto;
+}
+
+.museum {
+
+  background-color: white;
+
+}
+
+table-city-btn {
+  background: none !important;
+  border: none !important;
+  /* padding: 10px; */
+  width: 100%;
+  text-align: left;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.table-city-btn {
+  border: none !important;
+  text-decoration: none !important;
+}
+
+.table-city-btn:hover {
+  background-color: #f8f9fa;
+  color: #007bff;
+  text-decoration: none;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+
+}
+
+.menu .nav-link {
+  color: #004982 !important;
+  font-weight: 500;
+}
+
+.login {
+  border: white !important;
+  background-color: white !important;
+  color: #004982 !important;
+
+}
+
+
+.login:hover {
+  border: white !important;
+  background-color: white !important;
+  color: #004982 !important;
+
+}
+
+.icon {
+  font-size: 2.5rem;
+  color: #8a0e56;
+}
+
+.butn:hover .icon {
+  color: #ffffff;
+  font-size: 2rem;
+}
+
+
+button.butn {
+  border: none !important;
+  box-shadow: 1px 1px 5px 2px grey !important;
+  color: #004982;
+  font-size: 1.2rem;
+  background-color: white;
+}
+
+button.butn:hover {
+
+  background-color: #004982;
+  color: white;
+}
+
+.hero-section {
+  background-color: #3A556A1A !important;
+}
+
+.search {
+  background-color: #004982 !important;
+  color: white !important;
+}
+
+input::placeholder {
+  color: white !important;
+}
+
+.ico {
+  position: relative;
+  left: -40px;
+  top: 90%;
+  transform: translatey(90%);
+  color: white;
+}
+/* Base state: Icon is blue */
+.bun .custom-icon {
+  color: #0d6efd; /* This is the standard Bootstrap primary blue */
+  transition: color 0.3s ease; /* Makes the color change smooth */
+}
+
+/* Hover state: Button background turns blue, Icon turns white */
+.bun:hover {
+  background-color: #0d6efd !important;
+  color: white !important;
+}
+
+.bun:hover .custom-icon {
+  color: white !important;
+}
+
+.search-btn-animate {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0d6efd; /* Initial Blue Text */
+  background: white;
+  border: 2px solid #0d6efd;
+  border-radius: 50px;
+  cursor: pointer;
+  overflow: hidden; /* Important: keeps the animation inside the button */
+  transition: color 0.4s ease-in-out;
+  z-index: 1;
+}
+
+/* The "fill" layer that starts at width 0 */
+.search-btn-animate::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0; /* Start empty */
+  height: 100%;
+  background-color: #0d6efd; /* Blue Fill */
+  transition: width 0.4s ease-in-out;
+  z-index: -1; /* Sits behind the text */
+}
+
+/* Hover States */
+.search-btn-animate:hover {
+  color: white; /* Text turns white */
+}
+
+.search-btn-animate:hover::before {
+  width: 100%; /* Fill expands to full width */
+}
+
+.search-btn-animate:hover .search-icon {
+  color: white;
+  transform: scale(1.1); /* Slight pop on the icon */
+}
+
+.search-icon {
+  transition: all 0.4s ease-in-out;
+  color: #0d6efd;
+}
+
+
+/* Icon box ke corners round aur matching karne ke liye */
+.input-group-text {
+  border-left: none !important;
+}
+/* Login button ka default style aur hover effect */
+.log-login {
+    border-color: #014A82 !important;
+    color: #014A82 !important;
+    transition: all 0.3s ease;
+}
+
+.log-login:hover {
+    background-color: #014A82 !important;
+    color: white !important;
+}
+
+/* SignIn button ka permanent background */
+.log-signin {
+    background-color: #014A82 !important;
+    color: white !important;
+    border: none !important;
+}
+
+.log-signin:hover {
+    background-color: #00365d !important; /* Thoda dark shade hover par */
+}
+
+*, ::after, ::before {
+  box-sizing: border-box;
+}
+
+/* Mobile screen (sm) par menu ko center karne aur layout ke upar dikhane ke liye */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    position: absolute;
+    top: 100%; /* Navbar ke bilkul niche se start hoga */
+    left: 0;
+    right: 0;
+    z-index: 1050; /* Hero section se upar rahe */
+    background-color: #ffffff; /* Background color zaroori hai taake niche ka text nazar na aaye */
+    width: 100%;
+    padding: 1rem 0;
+    text-align: center; /* Text ko center karne ke liye */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Thora shadow taake alag nazar aaye */
+  }
+
+  .navbar-nav {
+    width: 100%;
+  }
+
+  /* Hero section ko niche jane se rokne ke liye navbar par relative position */
+  .navbar {
+    position: relative;
+  }
+}
