@@ -33,7 +33,7 @@ const Heading = (props) => {
 
   const [phone, setPhone] = useState("");
   const [error, setError] = useState(false);
-  const [password, setPassword] = useState("");
+  // const [password, setPassword] = useState("");
   const [countryCode, setCountryCode] = useState("");
 
   const changePhone = (e) => {

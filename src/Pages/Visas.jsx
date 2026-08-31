@@ -4,7 +4,7 @@ import Heading from '../component/Heading';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import { Link } from "react-router-dom";
+// import { Link } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 import Last from '../component/Last';
 
@@ -105,7 +105,6 @@ export default function Visas() {
             color: "white",
             textAlign: "center",
             paddingTop: "300px",
-            color: 'white'
           }}
         >
           <h1 className='text-white'>Speed up your Visa process</h1>

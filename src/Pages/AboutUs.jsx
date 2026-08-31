@@ -39,7 +39,6 @@ export default function AboutUs() {
             color: "white",
             textAlign: "center",
             paddingTop: "300px",
-            color: 'white'
           }}
         >
           <h1 className='text-white'>Who we are ?</h1>
