@@ -1,11 +1,11 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
+// import App from './App';
 import reportWebVitals from './reportWebVitals';
 import  { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import Flight from './Pages/Flight';
-import Buses from './Pages/Buses';
+// import Buses from './Pages/Buses';
 import AboutUs from './Pages/AboutUs';
 import Visas from './Pages/Visas';
 import UmarahJourney from './Pages/UmarahJourney';

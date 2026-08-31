@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react'; // Added useRef here
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Pagination, Navigation } from "swiper/modules";
+import { Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
@@ -14,20 +14,20 @@ export default function Scroll() {
     const progressContent = useRef(null);
     const appSectionRef = useRef(null);
 
-    const onAutoplayTimeLeft = (swiper, time, progress) => {
-        if (progressCircle.current)
-            progressCircle.current.style.setProperty("--progress", 1 - progress);
-        if (progressContent.current)
-            progressContent.current.textContent = `${Math.ceil(time / 1000)}`;
-    };
+    // const onAutoplayTimeLeft = (swiper, time, progress) => {
+    //     if (progressCircle.current)
+    //         progressCircle.current.style.setProperty("--progress", 1 - progress);
+    //     if (progressContent.current)
+    //         progressContent.current.textContent = `${Math.ceil(time / 1000)}`;
+    // };
 
     // --- Scroll Function ---
-    const scrollToApp = (e) => {
-        e.preventDefault();
-        appSectionRef.current?.scrollIntoView({ behavior: "smooth" });
-    };
+    // const scrollToApp = (e) => {
+    //     e.preventDefault();
+    //     appSectionRef.current?.scrollIntoView({ behavior: "smooth" });
+    // };
 
-    const [show, setShow] = useState(false);
+    // const [show, setShow] = useState(false);
 
     return (
         <Container className="my-5">
