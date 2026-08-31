@@ -1,5 +1,5 @@
 import React, { useState, useRef } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import {
@@ -48,9 +48,9 @@ const Heading = (props) => {
     }
   };
 
-  const changePassword = (e) => setPassword(e.target.value);
-  const changeCountryCode = (e) => setCountryCode(e.target.value);
-  const [OnecountryCode, OnesetCountryCode] = useState("+92");
+  // const changePassword = (e) => setPassword(e.target.value);
+  // const changeCountryCode = (e) => setCountryCode(e.target.value);
+  // const [OnecountryCode, OnesetCountryCode] = useState("+92");
   const [countryFlag, setCountryFlag] = useState("/images/pakistan.png");
 
   const [securityCode, setSecurityCode] = useState("");
@@ -59,15 +59,15 @@ const Heading = (props) => {
   const handleInputChange = (e) => setSecurityCode(e.target.value);
   const toggleVisibility = () => setIsTextVisible(!isTextVisible);
 
-  const notify = () => toast("Wow so easy!");
+  // const notify = () => toast("Wow so easy!");
 
   return (
     <>
       <nav className="navbar navbar-expand-lg shadow-lg" style={{ background: "white" }}>
         <div className="container-fluid bg-light ps-4">
-         <Link to='/'>
-          <img src="image1.png" alt="Logo" style={{ height: '4rem', width: "10rem" }} />
-         </Link>
+          <Link to='/'>
+            <img src="image1.png" alt="Logo" style={{ height: '4rem', width: "10rem" }} />
+          </Link>
           <button
             className="navbar-toggler"
             type="button"
@@ -173,9 +173,17 @@ const Heading = (props) => {
               </Form.Group>
 
               <div className="text-center mb-3">
-                <a href="#" style={{ textDecoration: 'none' }}>
-                  <span style={{ color: '#0d6efd', fontWeight: '500', fontSize: '14px' }}>Forget Password?</span>
-                </a>
+                <Link
+                  to="/forgot-password"
+                  style={{
+                    textDecoration: 'none',
+                    color: '#0d6efd',
+                    fontWeight: '500',
+                    fontSize: '14px'
+                  }}
+                >
+                  Forget Password?
+                </Link>
               </div>
 
               <Button
@@ -208,7 +216,7 @@ const Heading = (props) => {
 };
 
 export function Landingpage() {
-  const navigate = useNavigate();
+  // const navigate = useNavigate();
   const departureRef = useRef(null);
   const returnRef = useRef(null);
 

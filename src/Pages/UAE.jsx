@@ -4,7 +4,6 @@ import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { Form, Button, Modal } from 'react-bootstrap';
-import { useNavigate } from "react-router-dom";
 import Last from '../component/Last';
 
 // --- 1. VISA MODAL COMPONENT (Isi file ke andar define kiya hai) ---
@@ -65,7 +64,7 @@ function VisaModal({ show, handleClose }) {
 
 // --- 2. MAIN PAGE COMPONENT ---
 export default function UaeJourney() {
-    const navigate = useNavigate();
+    // const navigate = useNavigate();
 
     // Modal State Logic
     const [showModal, setShowModal] = useState(false);

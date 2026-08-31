@@ -1,4 +1,4 @@
-import React, { useRef } from 'react'; // Added useRef here
+import React from 'react'; // Added useRef here
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";

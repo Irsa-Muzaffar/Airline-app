@@ -1,11 +1,11 @@
 import React from 'react'
 import { Link } from 'react-router-dom';
 // import Button from 'react-bootstrap/Button';
-import { Modal,Container, Row } from 'react-bootstrap';
+import { Modal, Container, Row } from 'react-bootstrap';
 import Col from "react-bootstrap/Col";
 import Form from "react-bootstrap/Form";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import  { useRef } from "react";
+import { useRef } from "react";
 import {
   faCalendar,
   faLocationDot,
@@ -28,8 +28,10 @@ export function Lalalalal() {
 
   const [show, setShow] = useState(false);
   const [activeField, setActiveField] = useState("");
-  const [fromCity, setFromCity] = useState("City or Airport");
-  const [toCity, setToCity] = useState("City or Airport");
+  // const [fromCity, setFromCity] = useState("City or Airport");
+  // const [toCity, setToCity] = useState("City or Airport");
+  const [fromCity] = useState("City or Airport");
+  const [toCity] = useState("City or Airport");
   const [departureDate, setDepartureDate] = useState("Date");
   const [returnDate, setReturnDate] = useState("Date");
 
@@ -60,7 +62,7 @@ export function Lalalalal() {
   };
 
 
-  
+
 
   return (
     <>
