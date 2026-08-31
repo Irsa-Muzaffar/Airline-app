@@ -1,13 +1,12 @@
 import React from 'react'
 import { Link } from 'react-router-dom';
-import Button from 'react-bootstrap/Button';
-import { Modal,Container, Row,Table } from 'react-bootstrap';
+// import Button from 'react-bootstrap/Button';
+import { Modal,Container, Row } from 'react-bootstrap';
 import Col from "react-bootstrap/Col";
 import Form from "react-bootstrap/Form";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import  { useRef } from "react";
 import {
-  faArrowRightArrowLeft,
   faCalendar,
   faLocationDot,
   faMagnifyingGlass,
@@ -26,7 +25,6 @@ export function Lalalalal() {
   // --- FIXED: Defined the missing Refs ---
   const departureRef = useRef(null);
   const returnRef = useRef(null);
-  const appSectionRef = useRef(null);
 
   const [show, setShow] = useState(false);
   const [activeField, setActiveField] = useState("");
@@ -45,11 +43,11 @@ export function Lalalalal() {
     setShow(true);
   };
 
-  const handleCitySelect = (city) => {
-    if (activeField === "from") setFromCity(city);
-    else if (activeField === "to") setToCity(city);
-    handleClose();
-  };
+  // const handleCitySelect = (city) => {
+  //   if (activeField === "from") setFromCity(city);
+  //   else if (activeField === "to") setToCity(city);
+  //   handleClose();
+  // };
 
   // --- FIXED: Defined the missing scrollToApp function ---
   const scrollToApp = (e) => {

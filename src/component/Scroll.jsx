@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react'; // Added useRef here
+import React, { useRef } from 'react'; // Added useRef here
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";
@@ -10,9 +10,9 @@ import Col from "react-bootstrap/Col";
 
 export default function Scroll() {
     // --- Refs fixed by importing useRef above ---
-    const progressCircle = useRef(null);
-    const progressContent = useRef(null);
-    const appSectionRef = useRef(null);
+    // const progressCircle = useRef(null);
+    // const progressContent = useRef(null);
+    // const appSectionRef = useRef(null);
 
     // const onAutoplayTimeLeft = (swiper, time, progress) => {
     //     if (progressCircle.current)
